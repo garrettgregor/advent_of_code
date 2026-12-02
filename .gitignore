@@ -57,3 +57,6 @@ build-iPhoneSimulator/
 
 # Ignore SimpleCov files
 **/coverage
+
+# Advent of Code puzzle inputs stay local (2026 onward)
+2026/**/puzzle_input*.txt
