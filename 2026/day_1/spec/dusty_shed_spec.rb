@@ -18,4 +18,10 @@ RSpec.describe DustyShed do
       expect(shed.part_1).to eq(186_276)
     end
   end
+
+  describe "#part_2" do
+    it "is computes the product of minimum 3 values" do
+      expect(shed.part_2).to eq(193_050)
+    end
+  end
 end
